@@ -11,7 +11,7 @@ I'm a **PhD student in Information Technology at Oakland University**. My resear
 | Degree | University | GPA |
 |---|---|---|
 | PhD in Information Technology (in progress) | Oakland University | 4.0 / 4.0 |
-| Master's | University of Michigan-Dearborn | 3.9 / 4.0 |
+| Master's in Computer Engineering (AI and Computer Graphics) | University of Michigan-Dearborn | 3.9 / 4.0 |
 
 ## Featured projects
 
